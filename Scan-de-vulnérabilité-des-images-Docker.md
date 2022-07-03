@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Les images Docker peuvent comporter des vulnérabilités pouvant être exploiter par un hacker.
 Dans ce billet, nous allons montrer comment utiliser l'utilitaire **[Trivy](https://github.com/aquasecurity/trivy)** pour scanner les potentielles vulnérabilités d'une image Docker.
